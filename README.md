@@ -20,9 +20,9 @@
 ---
 
 ## 📥 Direct Download
-Want to use it right now? Click the button below to download the project as a ZIP file.
+Click the button below to download the extension directly as a ZIP file.
 
-[![Download ZIP](https://img.shields.io/badge/Download-Project_ZIP-brightgreen?style=for-the-badge&logo=github)](../../archive/refs/heads/main.zip)
+[![Download ZIP](https://img.shields.io/badge/Download-Voise_Typing_ZIP-brightgreen?style=for-the-badge&logo=github)](https://github.com/mdalazim0/Voice-Typing-/raw/main/Voise_Typing.zip)
 
 ---
 
